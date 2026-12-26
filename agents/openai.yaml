@@ -1,4 +1,4 @@
 interface:
   display_name: "project-design-skill"
-  short_description: "从六套内置规范选型，统一前端设计变量，渲染多尺寸截图并修正页面"
-  default_prompt: "使用 $project-design-skill 根据当前项目选择合适的设计规范，类型不明时先问我，落实 DESIGN.md 和设计变量，检查实际页面截图并修正。"
+  short_description: "从六套设计规范选型，按项目技术栈复用开源组件并验收多尺寸截图"
+  default_prompt: "使用 $project-design-skill 识别项目类型，按技术栈复用合适的开源组件，落实设计规范并实际操作、截图和修正。类型不明时先问我。"

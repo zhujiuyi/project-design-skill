@@ -1,0 +1,120 @@
+{
+  "toast": {
+    "name": "Sonner",
+    "github": "https://github.com/emilkowalski/sonner",
+    "packages": {
+      "react": "sonner"
+    },
+    "check": "在操作实际成功后反馈，根部只挂一个 Toaster。确认同一操作只出现一次提示，表单字段错误仍就地显示。"
+  },
+  "command": {
+    "name": "cmdk",
+    "github": "https://github.com/dip/cmdk",
+    "packages": {
+      "react": "cmdk"
+    },
+    "also": [
+      "pacocoursey/cmdk"
+    ],
+    "check": "命令面板复用已有命令、权限和快捷键。验证输入筛选、方向键、回车执行、Esc 关闭与焦点返回。"
+  },
+  "otp": {
+    "name": "Input OTP",
+    "github": "https://github.com/guilhermerodz/input-otp",
+    "packages": {
+      "react": "input-otp"
+    },
+    "check": "保持单一字符串值、原表单提交和验证码自动填充语义。按业务长度检查输入、粘贴与前导零，不记录真实验证码。"
+  },
+  "number": {
+    "name": "NumberFlow",
+    "github": "https://github.com/barvian/number-flow",
+    "packages": {
+      "dom": "number-flow",
+      "react": "@number-flow/react",
+      "vue": "@number-flow/vue",
+      "svelte": "@number-flow/svelte"
+    },
+    "check": "仅在数值会变化且动效有意义时采用。保留币种、精度、单位和区域格式，验证数据更新后的最终读数，尊重减少动态效果偏好。"
+  },
+  "carousel": {
+    "name": "Embla Carousel",
+    "github": "https://github.com/davidjerleke/embla-carousel",
+    "packages": {
+      "dom": "embla-carousel",
+      "react": "embla-carousel-react",
+      "vue": "embla-carousel-vue",
+      "svelte": "embla-carousel-svelte",
+      "solid": "embla-carousel-solid"
+    },
+    "check": "保持原媒体与比例，接入当前索引、前后按钮、键盘和触控滑动，卸载时释放监听。自动播放仅在确有需求时引入。"
+  },
+  "sort": {
+    "name": "dnd kit",
+    "github": "https://github.com/clauderic/dnd-kit",
+    "packages": {
+      "dom": "@dnd-kit/dom",
+      "react": "@dnd-kit/react",
+      "vue": "@dnd-kit/vue",
+      "svelte": "@dnd-kit/svelte",
+      "solid": "@dnd-kit/solid"
+    },
+    "legacy": {
+      "react": [
+        "@dnd-kit/core",
+        "@dnd-kit/sortable"
+      ]
+    },
+    "check": "稳定 ID 绑定数据，按现有数据流保存新顺序。提供键盘或移动按钮替代并验证排序结果。现代 API 的 /sortable 是导入子路径，需要 move 工具时核对 @dnd-kit/helpers。"
+  },
+  "date": {
+    "name": "DayPicker",
+    "github": "https://github.com/gpbl/react-day-picker",
+    "packages": {
+      "react": "@daypicker/react"
+    },
+    "legacy": {
+      "react": [
+        "react-day-picker"
+      ]
+    },
+    "check": "日历需要按版本导入样式并映射主题。保留语言、周起始日、时区和日期格式，验证选中日期与表单值一致。"
+  },
+  "drop": {
+    "name": "React Dropzone",
+    "github": "https://github.com/react-dropzone/react-dropzone",
+    "packages": {
+      "react": "react-dropzone"
+    },
+    "check": "只负责文件选取、拖入和约束。保留原上传接口、进度、校验和重试。验证点击和拖入能进入原处理流程，使用本地样例，避免生产上传。"
+  },
+  "table": {
+    "name": "TanStack Table",
+    "github": "https://github.com/TanStack/table",
+    "packages": {
+      "react": "@tanstack/react-table",
+      "vue": "@tanstack/vue-table",
+      "svelte": "@tanstack/svelte-table",
+      "solid": "@tanstack/solid-table",
+      "angular": "@tanstack/angular-table",
+      "preact": "@tanstack/preact-table",
+      "lit": "@tanstack/lit-table",
+      "dom": "@tanstack/table-core"
+    },
+    "check": "只提供表格逻辑，复用项目表格外观和行标识。沿用前端或服务端排序、分页和筛选，避免二次处理，按当前大版本验证数据、选择和窄屏操作。"
+  },
+  "float": {
+    "name": "Floating UI",
+    "github": "https://github.com/floating-ui/floating-ui",
+    "packages": {
+      "dom": "@floating-ui/dom",
+      "react": "@floating-ui/react",
+      "vue": "@floating-ui/vue",
+      "react-native": "@floating-ui/react-native"
+    },
+    "positionOnly": {
+      "react": "@floating-ui/react-dom"
+    },
+    "check": "区分定位与交互。检查滚动、翻转避让、焦点和关闭行为，卸载时清理自动更新监听。仅需定位时 React DOM 可选更小的定位包。"
+  }
+}
